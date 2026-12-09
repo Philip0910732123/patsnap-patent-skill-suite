@@ -3,13 +3,13 @@ name: patsnap-patent-skill-suite
 description: "中国专利全流程技能套件（智慧芽 MCP 增强）：挖掘专利点与编写交底书（发明/实用/外观），把已有交底改写成申请文件四件套，也可按材料交底申请一起做，著录检索支持智慧芽 MCP 语义检索与同族/引证分析，通俗解读专利，对照审查口径出政策简报，辅助审查答复。| China patents skill suite (PatSnap MCP enhanced): mine patent points and draft disclosures, rewrite an existing disclosure into application documents, search patents via PatSnap MCP with semantic search and family/citation analysis, explain patents, brief examination-policy changes, and assist office-action responses."
 version: "1.0.0"
 user-invocable: true
-argument-hint: "[可选：项目路径 / 交底书 / 申请底稿 / 发明分案 / 交底申请一起做 / 专利蒸馏 / 专利检索 / 专利号或 PDF / 专利地图 / 专利围栏 / 政策简报 / 审查答复 / 对照表]"
+argument-hint: "[可选：项目路径 / 交底书 / 申请底稿 / 发明分案 / 交底申请一起做 / 专利蒸馏 / 专利检索 / 专利号或 PDF / 专利地图 / 专利布局 / 专利围栏 / 政策简报 / 审查答复 / 对照表]"
 allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 ---
 
 # 中国专利技能
 
-按用户意图 **`Read`** 对应入口的 `SKILL.md`，再按该流程执行。**先查「路由判定表」定去向，再看「通则」。**
+按用户意图 `Read` 对应入口的 `SKILL.md`，再按该流程执行。**先查「路由判定表」定去向，再看「通则」。**
 
 | 能力 | 做什么 | 何时进入 | 入口 |
 |------|--------|----------|------|
@@ -25,7 +25,8 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 
 | 能力 | 做什么 | 入口 |
 |------|--------|------|
-| **交底** | 挖专利点 → 查新 → 成稿 → 迭代（发明 / 实用新型 / 外观）；首篇定稿后可做保护型 1+N 专利布局 | `skills/patent-disclosure/SKILL.md` |
+| **交底** | 挖专利点 → 查新 → 成稿 → 迭代（发明 / 实用新型 / 外观） | `skills/patent-disclosure/SKILL.md` |
+| **专利布局** | 保护型 1+N：分解 → 突围 → 功效矩阵 → 立项，出单文件页面；确认后分件派工交底（须点名） | `skills/patent-layout/SKILL.md` |
 | **申请文件** | 已有交底 → 权要 / 说明书 / 摘要 / 附图；发明母案与分案规划、原始披露核对 | `skills/patent-application/SKILL.md` |
 | **案卷** | 按发明人/工程师给的材料一趟写出交底书和申请文件 | `skills/patent-docket/SKILL.md` |
 | **专利蒸馏** | 申请文件合并成文风；思路按案件从交底与权要对照抽出 | `skills/patent-distill/SKILL.md` |
@@ -49,7 +50,8 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 
 ```
 SKILL.md                         # 本文件：子技能路由入口
-skills/patent-disclosure/        # 交底（含填表/线稿/CAD/公式/docx；围栏旁路）
+skills/patent-disclosure/        # 交底（含填表/线稿/CAD/公式/docx）
+skills/patent-layout/            # 专利布局（须显式；保护型 1+N）
 skills/patent-application/       # 申请文件四件套（须显式；须指定交底目录）
 skills/patent-docket/            # 案卷：交底到申请一趟串起来（须显式）
 skills/patent-distill/           # 专利蒸馏：文风与权要选择思路（须显式）
